@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "千问 Token Plan",
+    "description": "只需填写阿里云百炼千问 Token Plan 的 sk-sp API Key，即可在 DeepSeek Harness 中调用套餐内的文本/视觉模型。插件会实时读取官方 Token Plan 模型清单，为每个模型提供可选的思考强度，并允许单独收紧上下文长度和最大输出；设置页同时显示本地统计的 Token 用量与官方控制台入口。sk-sp Key 本身查不到剩余额度；可选填写只读 RAM AccessKey 后，即可在设置页直接显示官方剩余 Credits 与重置时间，否则显示本地统计与控制台链接。"
+  }
+}

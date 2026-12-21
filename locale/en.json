@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Qwen Token Plan",
+    "description": "Connect an Aliyun Bailian Qwen Token Plan subscription to DeepSeek Harness with just its sk-sp API key. The live catalog follows the official Token Plan model list, each model exposes selectable thinking effort, context and output limits can be tightened per model, and the settings page shows locally observed token usage plus the official console link. The sk-sp key cannot read remaining quota; optionally add a read-only RAM AccessKey to show official remaining Credits and reset time inside the settings page, otherwise local counters and console links are shown."
+  }
+}

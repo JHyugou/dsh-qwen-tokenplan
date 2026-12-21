@@ -1,0 +1,7 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Qwen Token Plan">
+  <circle cx="16.5" cy="16.5" r="10.5" stroke="#3157D5" stroke-width="3.2"/>
+  <path d="M23.4 23.4L30 30" stroke="#3157D5" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M11 16.5C11 13.46 13.46 11 16.5 11C19.54 11 22 13.46 22 16.5C22 19.54 19.54 22 16.5 22" stroke="#12A594" stroke-width="2.8" stroke-linecap="round"/>
+  <circle cx="16.5" cy="16.5" r="2.2" fill="#12A594"/>
+  <path d="M27.2 7.2L27.9 9.1L29.8 9.8L27.9 10.5L27.2 12.4L26.5 10.5L24.6 9.8L26.5 9.1L27.2 7.2Z" fill="#E8A317"/>
+</svg>

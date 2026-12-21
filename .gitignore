@@ -1,0 +1,19 @@
+# Dependencies and local runtime output
+node_modules/
+.pnpm-store/
+
+# Packaging artifacts
+*.zip
+dist/
+
+# Credentials and local state must never be committed
+.env
+.env.*
+state.json
+*.log
+*.bak
+*.bak-*
+
+# Editor / OS
+.DS_Store
+Thumbs.db
